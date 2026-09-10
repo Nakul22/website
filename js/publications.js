@@ -6,7 +6,7 @@ const publications = [
         image: "./assets/overview_figures/grade.png",
         links: [
             { text: "Project Page", url: "https://phi-lab-rice.github.io/GRADE/" },
-            { text: "Paper", url: "https://phi-lab-rice.github.io/GRADE/" },
+            { text: "Paper", url: "assets/papers/grade_mobicom2026_nakul.pdf" },
             { text: "Code", url: "https://github.com/phi-lab-rice/GRADE" },
             { text: "Weigths", url: "https://phi-lab-rice.github.io/grade/" },
         ],
