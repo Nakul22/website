@@ -558,6 +558,16 @@ a:focus {
     object-fit: cover;  /* This will ensure the image fills the space */
 }
 
+.award-image img[src$="sensys_2026.png"] {
+    object-position: left center;
+}
+
+.award-image img[src$="grade_mobicom_2026.png"],
+.award-image img[src$="dissertation_award.jpg"] {
+    object-fit: contain;
+    border-radius: 0;
+}
+
 /* Optional hover effect */
 /* .award-image:hover img {
     transform: scale(1.05);

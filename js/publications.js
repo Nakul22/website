@@ -8,9 +8,9 @@ const publications = [
             { text: "Project Page", url: "https://phi-lab-rice.github.io/GRADE/" },
             { text: "Paper", url: "assets/papers/grade_mobicom2026_nakul.pdf" },
             { text: "Code", url: "https://github.com/phi-lab-rice/GRADE" },
-            { text: "Weigths", url: "https://phi-lab-rice.github.io/grade/" },
+            { text: "Weights", url: "https://huggingface.co/phi-lab-rice/GRADE" },
         ],
-        awards: []
+        awards: ["Best Demo Runner-Up Award"]
     },
     {
         title: "RadarSFD: Single-Frame Diffusion with Pretrained Priors for Radar Point Clouds",
@@ -21,7 +21,7 @@ const publications = [
             { text: "Project Page", url: "https://phi-lab-rice.github.io/RadarSFD/" },
             { text: "Paper", url: "assets/papers/radarsfd_icra2026_nakul.pdf" },
             { text: "Code", url: "https://github.com/phi-lab-rice/RadarSFD" },
-            { text: "Weigths", url: "https://huggingface.co/Bin-0815/RadarSFD" },
+            { text: "Weights", url: "https://huggingface.co/Bin-0815/RadarSFD" },
             // { text: "Video", url: "#" },
             // { text: "Dataset (coming soon)", url: "#" }
         ],

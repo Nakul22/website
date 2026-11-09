@@ -1,5 +1,12 @@
 const awards = [
     {
+        title: "Best Demo Runner-Up Award (Project GRADE)",
+        year: "2026",
+        description: "Our GRADE demo received the Best Demo Runner-Up Award at MobiCom 2026. Congratulations to Bin Zhao and Patrick Chiou!",
+        image: "./assets/awards/grade_mobicom_2026.png",
+        link: "https://phi-lab-rice.github.io/GRADE/"
+    },
+    {
         title: "ACM SIGMOBILE Dissertation Award",
         year: "2026",
         description: "Awarded by ACM SIGMOBILE for outstanding doctoral dissertation research in the field of mobile computing and networking.",
@@ -23,7 +30,7 @@ const awards = [
     {
         title: "Best Poster Runner-Up Award (Project LiTEfoot)",
         year: "2024",
-        description: "LiTEfoot, a cellular-based ultra-low-power asset tracking tag, wins best poster award at SenSys 2024.",
+        description: "LiTEfoot, a cellular-based ultra-low-power asset tracking tag, wins the Best Poster Runner-Up Award at SenSys 2024.",
         image: "./assets/awards/sensys_2024.png",
         link: "https://sensys.acm.org/2024/demos/"
     },
@@ -37,7 +44,7 @@ const awards = [
     {
         title: "Distinguished Artifact Reviewer Award",
         year: "2024",
-        description: "Awarded for detialed, objective, timely and informative reviews in artifact review process.",
+        description: "Awarded for detailed, objective, timely and informative reviews in artifact review process.",
         image: "./assets/awards/mobisys_reviewer_2024.png",
         link: "https://www.sigmobile.org/mobisys/2024/"
     },
