@@ -12,32 +12,29 @@
         gtag('config', 'UA-109986221-2');
     </script>
 
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nakul Garg - Assistant Professor at Rice University</title>
 
-    <meta name="description" content="Nakul Garg - Assistant Professor in Electrical & Computer Engineering at Rice University, researching Ambient Intelligence, Wireless Sensing, Cyber-Physical Systems, and Embedded AI">
-    <meta name="keywords" content="Nakul Garg, Rice University, ECE, Electrical Computer Engineering, UMD, Computer Science, Wireless Sensing, Ambient Intelligence, Cyber-Physical Systems, Embedded AI">
+    <meta name="description" content="Nakul Garg directs the Physical Intelligence Lab (Phi Lab) at Rice University, researching mobile health, wireless sensing, wave-based computing, robotics, and ambient intelligence.">
+    <meta name="keywords" content="Nakul Garg, Rice University, ECE, Electrical Computer Engineering, UMD, Computer Science, Mobile Health, Wireless Sensing, Wave-Based Computing, Robotics, Ambient Intelligence">
     <meta name="author" content="Nakul Garg">
 
     <!-- For social media sharing -->
     <meta property="og:title" content="Nakul Garg - Assistant Professor at Rice University">
-    <meta property="og:description" content="Research in Ambient Intelligence, Wireless Sensing, Cyber-Physical Systems, and Embedded AI">
-    <meta property="og:url" content="YOUR_WEBSITE_URL">
+    <meta property="og:description" content="Research in mobile health, wireless sensing, wave-based computing, robotics, and ambient intelligence at Rice University's Physical Intelligence Lab.">
+    <meta property="og:url" content="https://nakulg.com/">
     
-    <!-- Add your profile image URL -->
-    <meta property="og:image" content="assets/images/nakul_headshot.jpeg">
+    <meta property="og:image" content="https://nakulg.com/assets/images/nakul_headshot_rice.jpg">
 
-
+    <link rel="preload" href="assets/fonts/roboto/roboto-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Optimize font awesome loading -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
     media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="css/typography.css">
     <link rel="stylesheet" href="css/styles.css">
 
-    <link rel="preconnect" href="https://cdn.jsdelivr.net">
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
 </head>
 
 <body>
@@ -48,7 +45,7 @@
     <nav class="navbar navbar-expand-lg navbar-light fixed-top">
         <div class="container">
             <a class="navbar-brand" href="#home" aria-label="Home">Nakul Garg</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                     aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -58,13 +55,16 @@
                         <a class="nav-link" href="#home" aria-current="location">Home</a>
                     </li>
                     <li class="nav-item">
+                        <a class="nav-link" href="#research">Research</a>
+                    </li>
+                    <li class="nav-item">
                         <a class="nav-link" href="#news">News</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#teaching">Teaching</a>
+                        <a class="nav-link" href="#publications">Publications</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#publications">Publications</a>
+                        <a class="nav-link" href="#teaching">Teaching</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#awards">Awards</a>
@@ -77,23 +77,25 @@
         </div>
     </nav>
 
-    <div class="container mt-4">
+    <main class="container mt-4">
         <div class="profile-section">
-            <div class="row g-4">
+            <div class="row g-4 align-items-center">
                 <div class="col-md-4">
                     <div class="text-center">
-                        <img src="assets/images/nakul_headshot.jpeg" alt="Nakul Garg" class="profile-image img-fluid" loading="eager">
+                        <div class="profile-image overflow-hidden">
+                            <img src="assets/images/nakul_headshot_rice.jpg" alt="Nakul Garg" class="img-fluid" width="1000" height="1000" fetchpriority="high">
+                        </div>
                         <div class="social-icons d-flex justify-content-center mt-3">
-                            <a href="https://scholar.google.co.in/citations?user=2YIGP0sAAAAJ&hl=en" target="_blank" aria-label="Google Scholar">
+                            <a href="https://scholar.google.co.in/citations?user=2YIGP0sAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar">
                                 <i class="fas fa-graduation-cap" aria-hidden="true"></i>
                             </a>
-                            <a href="https://www.linkedin.com/in/gargnakul/" target="_blank" aria-label="LinkedIn">
+                            <a href="https://www.linkedin.com/in/gargnakul/" target="_blank" rel="noopener" aria-label="LinkedIn">
                                 <i class="fab fa-linkedin" aria-hidden="true"></i>
                             </a>
-                            <a href="https://twitter.com/nakulgarg22" target="_blank" aria-label="Twitter">
+                            <a href="https://twitter.com/nakulgarg22" target="_blank" rel="noopener" aria-label="Twitter">
                                 <i class="fab fa-twitter" aria-hidden="true"></i>
                             </a>
-                            <a href="https://github.com/nakul22/" target="_blank" aria-label="GitHub">
+                            <a href="https://github.com/nakul22/" target="_blank" rel="noopener" aria-label="GitHub">
                                 <i class="fab fa-github" aria-hidden="true"></i>
                             </a>
                         </div>
@@ -101,78 +103,81 @@
                 </div>
                 <div class="col-md-8 profile-info">
                     <h1 class="name">Nakul Garg</h1>
-                    <h3 class="position">Assistant Professor</h3>
-                    <h4 class="affiliation"><a href="https://eceweb.rice.edu/" target="_blank">Electrical & Computer Engineering</a>, <a href="https://kenkennedy.rice.edu/" target="_blank">Ken Kennedy Institute</a>, <a href="https://www.rice.edu/" target="_blank">Rice University</a></h4>
+                    <p class="position">Assistant Professor</p>
+                    <p class="affiliation">Electrical &amp; Computer Engineering, <span>Ken Kennedy Institute</span>, <span>Rice University</span></p>
                     
-                    <p class="email" style="font-size:0.98rem; margin-bottom:0; margin-top:0.1rem; color:var(--secondary-color); letter-spacing:0.01em;">
-                        <span style="font-weight:500;">Email:</span> nakul <span style="font-family:monospace;">at</span> rice <span style="font-family:monospace;">dot</span> edu
-                    </p>
-
-                    
-                    <p class="office" style="font-size:0.98rem; margin-bottom:0; margin-top:0.1rem; color:var(--secondary-color); letter-spacing:0.01em;">
-                        <span style="font-weight:500;">Office:</span> O’Connor Building, Room 449
-                    </p>
-
-                    <p class="research-interests"><strong>Research Interests:</strong> Ambient Intelligence, Wireless Sensing, Healthcare, Embedded AI, Robotics</p>
-                    
-                    <div class="alert alert-info" role="alert" style="border-left: 4px solid #0d6efd; background-color: #f8f9fa; border: 1px solid #dee2e6; padding: 10px 16px; margin-top: 10px; margin-bottom: 10px; font-size: 1rem;">
-                        <strong>I have open positions for graduate students!</strong> Please feel free to reach out if you're interested in working on cutting-edge research in wireless sensing and ambient intelligence.
-                    </div>
-                    
+                    <p class="email"><strong>Email:</strong> nakul at rice dot edu</p>
+                    <p class="office"><strong>Office:</strong> O’Connor Building, Room 449</p>
+                    <p class="research-interests"><strong>Research Interests:</strong> Mobile Health, Wireless Sensing, Wave-Based Computing, Robotics, Ambient Intelligence</p>
                 </div>
             </div>
         </div>
 
-        <!-- Insert a picture here which spans the page -->
-        <!-- <div class="row mt-5">
-            <h2 class="mt-5">My Research</h2>
-            <div class="col text-center">
-                <img src="assets/overview_figures/my_overview_figure.png" alt="Nakul Garg" class="img-fluid mt-3" style="max-width: 75%;" loading="lazy">
+        <section id="research">
+            <h2 class="section-title">Research</h2>
+            <p>I direct the <strong>Physical Intelligence Lab (Phi Lab)</strong> at Rice, where we combine wave physics and computing to advance the frontiers of healthcare, robotics, and ambient intelligence.</p>
+            <ul class="list-unstyled d-grid gap-2">
+                <li class="d-flex gap-2">
+                    <span aria-hidden="true">🩺</span>
+                    <span><strong>Mobile health:</strong> Wearable sensing and intelligence for healthcare beyond the clinic.</span>
+                </li>
+                <li class="d-flex gap-2">
+                    <span aria-hidden="true">📡</span>
+                    <span><strong>Wireless sensing and perception:</strong> Enabling high-resolution perception in challenging environments.</span>
+                </li>
+                <!--
+                <li class="d-flex gap-2">
+                    <span aria-hidden="true">🔊</span>
+                    <span><strong>Computational acoustics:</strong> Shaping sound for sensing, communication, and immersive listening.</span>
+                </li>
+                -->
+                <li class="d-flex gap-2">
+                    <span aria-hidden="true">🧠</span>
+                    <span><strong>Wave-based computing:</strong> Harnessing wave dynamics to develop ultra-efficient computing systems.</span>
+                </li>
+            </ul>
+            <div class="openings">
+                <strong>We have open positions at all levels</strong> (undergraduate, master’s, PhD, and postdoc). Please feel free to reach out.
             </div>
-        </div> -->
+        </section>
 
-        <section id="news" class="container-fluid">
-            <h2 class="mt-5">News</h2>
+        <section id="news" class="mt-5">
+            <h2 class="section-title">News</h2>
             <ul class="news-list">
-                <li><strong class="news-new">New!</strong> Our GRADE demo received the Best Demo Runner-Up Award at MobiCom 2026. Congratulations to Bin Zhao and Patrick Chiou!</li>
-                <li><strong class="news-new">New!</strong> Our SmartSpaces project received an NSF VINES award, in collaboration with Ashutosh Sabharwal and the University of Oulu.</li>
-                <li><strong class="news-new">New!</strong> Bin's work on single-frame generative radar depth estimation, GRADE, accepted at MobiCom 2026.</li>
-                <li><strong class="news-new">New!</strong> Received <a href="https://www.sigmobile.org/grav/awards/phd-thesis-award" target="_blank">SIGMOBILE Dissertation Award</a>.</li>
-                <li>Project Amulet wins the Best Demo Award at SenSys 2026.</li>
-                <li>Bin's work on radar imaging using diffusion priors, RadarSFD, accepted at ICRA 2026.</li>
-                <li>Collaborative work with UW on underwater localization using metastructures accepted at SenSys 2026.</li>
-                <li>SPiDR was highlighted in <a href="https://cacm.acm.org/research-highlights/spidr-microstructure-assisted-vision-for-ubiquitous-tiny-robots/" target="_blank">Communications of the ACM</a>.</li>
-                <li>I am joining <a href="https://eceweb.rice.edu/" target="_blank">Rice University ECE</a> as an Assistant Professor.</li>
-                <li>Supported by <a href="https://new.nsf.gov/funding/initiatives/i-corps" target="_blank">NSF I-Corps</a> to build Next-Gen Wearables with Spatial Intelligence.</li>
-                <li>Project LiTEfoot received the <a href="https://sensys.acm.org/2024/demos/">Best Poster Runner-Up Award</a> at SenSys 2024.</li>
+                <li><strong class="news-new">New!</strong> Collaborative work with UW on underwater navigation was accepted at HotMobile 2027.</li>
+                <li><strong class="news-new">New!</strong> Our GRADE demo received the <a href="https://www.sigmobile.org/mobicom/2026/awards.html" target="_blank" rel="noopener">Best Demo Runner-Up Award</a> at MobiCom 2026. Congratulations to Bin Zhao and Patrick Chiou!</li>
+                <li><strong class="news-new">New!</strong> Our SmartSpaces project received an <a href="https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2549442" target="_blank" rel="noopener">NSF VINES award</a>, in collaboration with Ashutosh Sabharwal and the University of Oulu.</li>
+                <li>Bin's work on single-frame generative radar depth estimation, <a href="https://phi-lab-rice.github.io/GRADE/" target="_blank" rel="noopener">GRADE</a>, was accepted at MobiCom 2026.</li>
+                <li>Received the <a href="https://www.sigmobile.org/grav/awards/phd-thesis-award" target="_blank" rel="noopener">SIGMOBILE Dissertation Award</a>.</li>
+                <li>Project AMULET won the Best Demo Award at SenSys 2026.</li>
+            </ul>
+            <ul class="news-list" id="older-news">
+                <li>Bin's work on radar imaging using diffusion priors, RadarSFD, was accepted at ICRA 2026.</li>
+                <li>Collaborative work with UW on underwater localization using metastructures was accepted at SenSys 2026.</li>
+                <li>SPiDR was highlighted in <a href="https://cacm.acm.org/research-highlights/spidr-microstructure-assisted-vision-for-ubiquitous-tiny-robots/" target="_blank" rel="noopener">Communications of the ACM</a>.</li>
+                <li>I joined <a href="https://eceweb.rice.edu/" target="_blank" rel="noopener">Rice University ECE</a> as an Assistant Professor.</li>
+                <li>Supported by <a href="https://www.nsf.gov/funding/initiatives/i-corps" target="_blank" rel="noopener">NSF I-Corps</a> to build Next-Gen Wearables with Spatial Intelligence.</li>
+                <li>Project LiTEfoot received the <a href="https://sensys.acm.org/2024/demos/" target="_blank" rel="noopener">Best Poster Runner-Up Award</a> at SenSys 2024.</li>
                 <li>Invited talk at EnSyS Workshop at SenSys 2024.</li>
-                <!-- <li>Co-chairing the <a href="https://s32024.smartnets.yale.edu/index.html">S3 workshop</a> at MobiCom 2024. Feel free to preregister <a href="https://www.sigmobile.org/mobicom/2024/registration.html">here</a>!</li> -->
-                <li>Honored with the <a href="https://marconisociety.org/ys-bio/nakul-garg-2024/">Marconi Society Young Scholar Award</a>.</li>
-                <li>Named a <a href="https://risingstars.linklab.virginia.edu/2024/participants/nakul-garg.html">Cyber-Physical Systems (CPS) Rising Star</a> for 2024.</li>
-                <li>Received the <a href="https://www.sigmobile.org/mobisys/2024/">Distinguished Artifact Reviewer Award</a> at MobiSys 2024.</li>
-                <!-- <li>Project SPiDR selected for the ACM SIGMOBILE Research Highlight.</li> -->
-                <!-- <li>Project Sirius awarded <a href="https://www.sigmobile.org/mobisys/2023/">Best Poster</a> at MobiSys 2023.</li> -->
-                <!-- <li>Awarded the <a href="https://www.cs.umd.edu/article/2024/04/three-phd-students-honored-ann-g-wylie-dissertation-fellowship">Ann G. Wylie Dissertation Fellowship</a>.</li> -->
-                <!-- <li>Received the UMD Future Faculty Fellowship.</li> -->
-                <!-- <li>Received the Outstanding Teaching Assistant Award (top 2% of 2800+ TAs).</li> -->
-                <!-- <li>Project SPiDR received the <a href="https://www.sigmobile.org/mobisys/2022/">Best Paper Award</a> at MobiSys 2022.</li> -->
-                <!-- <li>Project Owlet received the <a href="https://www.sigmobile.org/mobisys/2021/">Best Demo Award</a> at MobiSys 2021.</li> -->
-                <!-- <li>Project Owlet featured on <a href="https://dl.acm.org/newsletter/sigmobile-getmobile">ACM GetMobile</a> cover.</li> -->
-                <!-- <li>Awarded the University of Maryland Dean's Fellowship 2019.</li> -->
+                <li>Co-chaired the <a href="https://www.sigmobile.org/mobicom/2024/workshop_program.html" target="_blank" rel="noopener">S3 workshop</a> at MobiCom 2024.</li>
+                <li>Honored with the <a href="https://marconisociety.org/ys-bio/nakul-garg-2024/" target="_blank" rel="noopener">Marconi Society Young Scholar Award</a>.</li>
+                <li>Named a <a href="https://risingstars.linklab.virginia.edu/2024/participants/nakul-garg.html" target="_blank" rel="noopener">Cyber-Physical Systems (CPS) Rising Star</a> for 2024.</li>
+                <li>Received the <a href="https://www.sigmobile.org/mobisys/2024/" target="_blank" rel="noopener">Distinguished Artifact Reviewer Award</a> at MobiSys 2024.</li>
+                <li>Project SPiDR selected for the ACM SIGMOBILE Research Highlight.</li>
+                <li>Project Sirius awarded <a href="https://www.sigmobile.org/mobisys/2023/" target="_blank" rel="noopener">Best Poster</a> at MobiSys 2023.</li>
+                <li>Awarded the <a href="https://www.cs.umd.edu/article/2024/04/three-phd-students-honored-ann-g-wylie-dissertation-fellowship" target="_blank" rel="noopener">Ann G. Wylie Dissertation Fellowship</a>.</li>
+                <li>Received the UMD Future Faculty Fellowship.</li>
+                <li>Received the Outstanding Teaching Assistant Award (top 2% of 2,800+ TAs).</li>
+                <li>Project SPiDR received the <a href="https://www.sigmobile.org/mobisys/2022/" target="_blank" rel="noopener">Best Paper Award</a> at MobiSys 2022.</li>
+                <li>Project Owlet received the <a href="https://www.sigmobile.org/mobisys/2021/" target="_blank" rel="noopener">Best Demo Award</a> at MobiSys 2021.</li>
+                <li>Project Owlet featured on <a href="https://dl.acm.org/newsletter/sigmobile-getmobile" target="_blank" rel="noopener">ACM GetMobile</a> cover.</li>
+                <li>Awarded the University of Maryland Dean's Fellowship 2019.</li>
                 <!-- <li>Awarded best project for Food Safety by President of India 2017.</li> -->
                 <!-- <li>Team Awarded the Celestini Project India Prize 2017.</li> -->
                 <!-- <li>Awarded first place, eYantra robotics competition, IIT Bombay 2017.</li> -->
                 <!-- <li>Awarded second place, eYantra robotics competition, IIT Bombay 2016.</li> -->
             </ul>
-        </section>
-
-        <section id="teaching" class="section mt-5">
-            <h2 class="section-title">Teaching</h2>
-            <ul class="course-list">
-                <li><strong>Mobile and Embedded Systems</strong> (COMP 424 / ELEC 424/553) — Spring 2026, Spring 2027</li>
-                <!-- <li>Fall 2025: <a href="teaching/elec537" target="_blank">ELEC 537 - Intelligent Mobile Systems</a></li> -->
-                <li><strong>Intelligent Mobile Systems</strong> (ELEC 537) — Fall 2025, Fall 2026</li>
-            </ul>
+            <button class="news-toggle" type="button" aria-expanded="false" aria-controls="older-news" hidden>View older news</button>
         </section>
 
         <section id="publications" class="mt-5">
@@ -180,6 +185,16 @@
             <div id="pub-list" role="list">
                 <!-- Publications will be dynamically inserted here -->
             </div>
+            <p class="mt-3 mb-0"><a href="https://scholar.google.co.in/citations?user=2YIGP0sAAAAJ&amp;hl=en" target="_blank" rel="noopener">View complete list on Google Scholar</a></p>
+        </section>
+
+        <section id="teaching" class="section mt-5">
+            <h2 class="section-title">Teaching</h2>
+            <ul class="course-list">
+                <li><strong>Mobile and Embedded Systems</strong> (COMP 424 / ELEC 424/553) — Spring 2026, Spring 2027</li>
+                <!-- <li>Fall 2025: <a href="teaching/elec537" target="_blank" rel="noopener">ELEC 537 - Intelligent Mobile Systems</a></li> -->
+                <li><strong>Intelligent Mobile Systems</strong> (ELEC 537) — Fall 2025, Fall 2026</li>
+            </ul>
         </section>
 
         <section id="awards" class="section mt-5">
@@ -189,7 +204,7 @@
             </div>
         </section>
 
-    </div>
+    </main>
 
     <footer class="footer bg-light py-3 mt-5">
         <div class="container text-center">
@@ -197,10 +212,44 @@
         </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="js/navigation.js"></script>
+    <script>
+        const newsButton = document.querySelector('.news-toggle');
+        const olderNews = document.getElementById('older-news');
+        olderNews.hidden = true;
+        newsButton.hidden = false;
+        newsButton.addEventListener('click', () => {
+            const expanding = olderNews.hidden;
+            olderNews.hidden = !expanding;
+            newsButton.setAttribute('aria-expanded', String(expanding));
+            newsButton.textContent = expanding ? 'Hide older news' : 'View older news';
+            // Keep the end of the shorter list in view when the archive closes.
+            if (!expanding && newsButton.getBoundingClientRect().top < 84) {
+                newsButton.scrollIntoView({ block: 'center', behavior: 'instant' });
+            }
+        });
+
+        const sectionLinks = [...document.querySelectorAll('#navbarNav .nav-link')];
+        const sections = sectionLinks.map(link => document.querySelector(link.hash));
+        let activeSection;
+        function markSection() {
+            const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1;
+            const current = atBottom ? sections.length - 1
+                : sections.findLastIndex(section => section.getBoundingClientRect().top <= 90);
+            if (current === activeSection) return;
+            activeSection = current;
+            sectionLinks.forEach((link, index) => {
+                if (index === Math.max(0, current)) link.setAttribute('aria-current', 'location');
+                else link.removeAttribute('aria-current');
+            });
+        }
+        window.addEventListener('scroll', markSection, { passive: true });
+        window.addEventListener('resize', markSection);
+        markSection();
+    </script>
     <script src="js/awards.js" defer></script>
     <script src="js/publications.js" defer></script>
-    <script src="js/documentTracking.js"></script>
     <script src="js/analytics.js" defer></script>
 
 </body>

@@ -17,13 +17,14 @@
           'page_title': 'Teaching Page - ELEC 537'
         });
     </script>
+    <link rel="stylesheet" href="../../css/typography.css">
     <link rel="stylesheet" href="styles.css">
     <!-- minimal highlight styles (does not change structure/columns) -->
     <style>
       .pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;line-height:1;border:1px solid currentColor}
       .pill.holiday{background:#fff1f1;color:#a40000;border-color:#ffc9c9}
       .pill.exam{background:#eef3ff;color:#003a9b;border-color:#c7d7ff}
-      .pill.workshop{background:#eefd f3;color:#0a6c3a;border-color:#bff0d3}
+      .pill.workshop{background:#eefdf3;color:#0a6c3a;border-color:#bff0d3}
       tr.holiday-row td{background:#fff8f8}
       tr.assessment-row td{background:#f6f9ff}
       tr.workshop-row td{background:#f6fff8}
@@ -44,7 +45,7 @@
 
     <div class="course-info">
         <div class="info-section">
-            <p><strong>Instructor:</strong> <a href="https://nakulg.com" class="website-link" target="_blank">Nakul Garg</a> (<a href="mailto:nakul@rice.edu" class="email-link">nakul@rice.edu</a>)</p>
+            <p><strong>Instructor:</strong> <a href="https://nakulg.com" class="website-link" target="_blank" rel="noopener">Nakul Garg</a> (<a href="mailto:nakul@rice.edu" class="email-link">nakul@rice.edu</a>)</p>
             <p><strong>Lectures:</strong> Tu - Th, 4:00pm - 5:15pm</p>
             <p><strong>Location:</strong> James Baker Hall, 116</p>
             <p><strong>TA's:</strong></p>
@@ -83,14 +84,14 @@
          INTERACTIVE COURSE SCHEDULE
          ================================ -->
     <div class="lectures-section">
-        <div class="schedule-title">Schedule.</div>
-        
+        <h3 id="schedule-heading">Schedule.</h3>
+        <div class="schedule-scroll" role="region" aria-labelledby="schedule-heading" tabindex="0">
         <table>
             <thead>
                 <tr>
                     <th style="width: 60px;">#</th>
                     <th style="width: 100px;">DATE</th>
-                    <th style="width: 500px;">TOPIC</th>
+                    <th style="width: auto;">TOPIC</th>
                     <th style="width: 140px;">ASSIGNMENT</th>
                     <th style="width: 200px;">READING</th>
                 </tr>
@@ -104,61 +105,61 @@
                 <tr class="expandable-row">
                     <td class="lecture-number">1</td>
                     <td class="date-cell">Aug 26</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 1)">Introduction to Intelligent Mobile Systems</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-1">Introduction to Intelligent Mobile Systems</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
                     <td class="reading-cell">
-                        <div class="reading-main"><a href="http://ccr.sigcomm.org/online/files/p83-keshavA.pdf" target="_blank">How to read a paper</a></div>
-                        <div class="reading-main"><a href="https://synrg.csl.illinois.edu/papers/earable_hotmobile21.pdf" target="_blank">Earable Computing</a></div>
+                        <div class="reading-main"><a href="http://ccr.sigcomm.org/online/files/p83-keshavA.pdf" target="_blank" rel="noopener">How to read a paper</a></div>
+                        <div class="reading-main"><a href="https://synrg.csl.illinois.edu/papers/earable_hotmobile21.pdf" target="_blank" rel="noopener">Earable Computing</a></div>
                     </td>
                 </tr>
-                <tr id="details-1" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Course overview, logistics, and a high-level view of the topics. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-1" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Course overview, logistics, and a high-level view of the topics. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
                 
                 <tr class="expandable-row">
                     <td class="lecture-number">2</td>
                     <td class="date-cell">Aug 28</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 2)">Sensors and Signals</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-2">Sensors and Signals</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
                     <td class="reading-cell">
-                        <div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/313451.313558" target="_blank">Next century challenges</a></div>
+                        <div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/313451.313558" target="_blank" rel="noopener">Next century challenges</a></div>
                     </td>
                 </tr>
-                <tr id="details-2" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Sensor fundamentals (IMU, acoustic, RF), ADCs, sampling, quantization. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-2" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Sensor fundamentals (IMU, acoustic, RF), ADCs, sampling, quantization. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
                 
                 <tr class="expandable-row">
                     <td class="lecture-number">3</td>
                     <td class="date-cell">Sep 2</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 3)">Signal Processing and Fourier Analysis</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-3">Signal Processing and Fourier Analysis</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
                     <td class="reading-cell"><span class="placeholder">&nbsp;</span></td>
                 </tr>
-                <tr id="details-3" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Fourier Transform, filtering, convolution, and time–frequency analysis. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-3" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Fourier Transform, filtering, convolution, and time–frequency analysis. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
                 
                 <tr class="expandable-row">
                     <td class="lecture-number">4</td>
                     <td class="date-cell">Sep 4</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 4)">Signal Processing and Fourier Analysis</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-4">Signal Processing and Fourier Analysis</button></td>
                     <td class="assignment-cell"><strong>Homework 1 Released</strong></td>
                     <td class="reading-cell"><span class="placeholder">&nbsp;</span></td>
                 </tr>
-                <tr id="details-4" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Windows, spectra, and practical discrete-time processing. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-4" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Windows, spectra, and practical discrete-time processing. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
                 
                 <tr class="expandable-row">
                     <td class="lecture-number">5</td>
                     <td class="date-cell">Sep 9</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 5)">Aliasing and Freq Shifting</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-5">Aliasing and Freq Shifting</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/3307334.3326078" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/3307334.3326078" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-5" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Sampling pitfalls; heterodyning; anti-aliasing practice. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-5" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Sampling pitfalls; heterodyning; anti-aliasing practice. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
                 
                 <!-- Theme 2: Spatial Sensing & Computing -->
@@ -169,45 +170,45 @@
                 <tr class="expandable-row">
                     <td class="lecture-number">6</td>
                     <td class="date-cell">Sep 11</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 6)">Wave Propagation &amp; Ranging</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-6">Wave Propagation &amp; Ranging</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://arxiv.org/abs/2506.09108" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://arxiv.org/abs/2506.09108" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-6" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Path loss, multipath, ToF/phase ranging (RF &amp; acoustics). <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-6" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Path loss, multipath, ToF/phase ranging (RF &amp; acoustics). <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
                 
                 <tr class="expandable-row">
                     <td class="lecture-number">7</td>
                     <td class="date-cell">Sep 16</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 7)">Wave Equation and Spatial Sensing</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-7">Wave Equation and Spatial Sensing</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/pdf/10.1145/3603269.3604851" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/pdf/10.1145/3603269.3604851" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-7" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Wave equation basics, propagating beams, phase wrapping in space/time. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-7" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Wave equation basics, propagating beams, phase wrapping in space/time. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
                 
                 <tr class="expandable-row">
                     <td class="lecture-number">8</td>
                     <td class="date-cell">Sep 18</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 8)">Arrays, Beamforming, Spatial Sensing</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-8">Arrays, Beamforming, Spatial Sensing</button></td>
                     <td class="assignment-cell"><strong>Homework 1 & Project Proposal Due</strong></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/abs/10.1145/3411839" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/abs/10.1145/3411839" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-8" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Array fundamentals, spatial filtering. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-8" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Array fundamentals, spatial filtering. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <tr class="expandable-row">
                     <td class="lecture-number">9</td>
                     <td class="date-cell">Sep 23</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 9)">Arrays, Beamforming, Spatial Sensing (cont.)</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-9">Arrays, Beamforming, Spatial Sensing (cont.)</button></td>
                     <td class="assignment-cell"><strong>Homework 2 Released</strong></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/pdf/10.1145/3230543.3230565" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/pdf/10.1145/3230543.3230565" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-9" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">DoA estimation, Array design, Synthetic apertures. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-9" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">DoA estimation, Array design, Synthetic apertures. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <!-- Theme: Wireless Communication and Perception -->
@@ -218,56 +219,56 @@
                 <tr class="expandable-row">
                     <td class="lecture-number">10</td>
                     <td class="date-cell">Sep 25</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 10)">Wireless Communication</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-10">Wireless Communication</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/3081333.3081366" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/3081333.3081366" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-10" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell"> <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-10" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell"> <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <tr class="expandable-row">
                     <td class="lecture-number">11</td>
                     <td class="date-cell">Sep 30</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 11)">Modulation</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-11">Modulation</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://deepakv.web.illinois.edu/assets/papers/RF-IDraw_SIGCOMM_2014.pdf" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://deepakv.web.illinois.edu/assets/papers/RF-IDraw_SIGCOMM_2014.pdf" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-11" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">AM/FM/PM, QAM, baseband vs passband, symbol mapping, bandwidth, SNR. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-11" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">AM/FM/PM, QAM, baseband vs passband, symbol mapping, bandwidth, SNR. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <tr class="expandable-row">
                     <td class="lecture-number">12</td>
                     <td class="date-cell">Oct 2</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 12)">Wireless Channel</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-12">Wireless Channel</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/3300061.3300133" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/3300061.3300133" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-12" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Path loss, shadowing, multipath, fading (Rayleigh/Rician), delay spread, coherence time/bandwidth, Doppler. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-12" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Path loss, shadowing, multipath, fading (Rayleigh/Rician), delay spread, coherence time/bandwidth, Doppler. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <tr class="expandable-row">
                     <td class="lecture-number">13</td>
                     <td class="date-cell">Oct 7</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 13)">Wireless Channel (cont.)</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-13">Wireless Channel (cont.)</button></td>
                     <td class="assignment-cell"><strong>Homework 2 Due</strong></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://ppjhh.com/publication/cgmm/cgmm.pdf" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://ppjhh.com/publication/cgmm/cgmm.pdf" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-13" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Channel models, power delay profile, equalization (ZF/MMSE), diversity, MIMO basics. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-13" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Channel models, power delay profile, equalization (ZF/MMSE), diversity, MIMO basics. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <tr class="expandable-row">
                     <td class="lecture-number">14</td>
                     <td class="date-cell">Oct 9</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 14)">OFDM and Synchronization</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-14">OFDM and Synchronization</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/3636534.3649369" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/3636534.3649369" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-14" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Subcarriers, IFFT/FFT, cyclic prefix, timing/CFO/SFO sync, pilots, PAPR. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-14" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Subcarriers, IFFT/FFT, cyclic prefix, timing/CFO/SFO sync, pilots, PAPR. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <!-- Holiday -->
@@ -286,41 +287,41 @@
                     <td class="assignment-cell"><strong>Midterm Exam</strong> &nbsp; <span class="pill exam">Assessment</span></td>
                     <td class="reading-cell"><span class="placeholder">&nbsp;</span></td>
                 </tr>
-                <tr id="details-midterm" class="lecture-details-row" style="display: none;">
+                <tr id="details-midterm" class="lecture-details-row" hidden>
                     <td colspan="5" class="lecture-details-cell">Covers Lectures 1–14.</td>
                 </tr>
 
                 <tr class="expandable-row">
                     <td class="lecture-number">15</td>
                     <td class="date-cell">Oct 21</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 15)">Localization</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-15">Localization</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/3447993.3448627" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/3447993.3448627" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-15" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">ToF/TDoA, AoA, RSSI, multilateration/triangulation, calibration, error sources. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-15" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">ToF/TDoA, AoA, RSSI, multilateration/triangulation, calibration, error sources. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <tr class="expandable-row">
                     <td class="lecture-number">16</td>
                     <td class="date-cell">Oct 23</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 16)">Guest Lecture</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-16">Guest Lecture</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://www.cs.cmu.edu/~justinc3/docs/oaebuds.pdf" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://www.cs.cmu.edu/~justinc3/docs/oaebuds.pdf" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-16" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Guest lecture, topic TBA, research/industry perspective. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-16" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Guest lecture, topic TBA, research/industry perspective. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <tr class="expandable-row">
                     <td class="lecture-number">17</td>
                     <td class="date-cell">Oct 28</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 17)">Wireless Imaging – NeRF</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-17">Wireless Imaging – NeRF</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/3570361.3592527" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/3570361.3592527" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-17" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">NeRF, radiance fields, volumetric rendering, pose estimation, data capture, reconstruction. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-17" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">NeRF, radiance fields, volumetric rendering, pose estimation, data capture, reconstruction. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <!-- Theme 3: On-Device Intelligence -->
@@ -331,56 +332,56 @@
                 <tr class="expandable-row">
                     <td class="lecture-number">18</td>
                     <td class="date-cell">Oct 30</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 18)">Structure Assisted Imaging</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-18">Structure Assisted Imaging</button></td>
                     <td class="assignment-cell"><strong>Homework 3 Released</strong> (Oct 31)</td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://arxiv.org/abs/2503.18698" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://arxiv.org/abs/2503.18698" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-18" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Structure priors, sparsity, constraints, SLAM/maps, optimization. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-18" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Structure priors, sparsity, constraints, SLAM/maps, optimization. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <tr class="expandable-row">
                     <td class="lecture-number">19</td>
                     <td class="date-cell">Nov 4</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 19)">Hidden Markov Models - Predicting the Future</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-19">Hidden Markov Models - Predicting the Future</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://static1.squarespace.com/static/5dbfa469f492b24b4fe947ce/t/67633f8a8fe5252bbb2f51b8/1734557581523/Hypercam_PDF.pdf" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://static1.squarespace.com/static/5dbfa469f492b24b4fe947ce/t/67633f8a8fe5252bbb2f51b8/1734557581523/Hypercam_PDF.pdf" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-19" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell"> <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-19" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell"> <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <tr class="expandable-row">
                     <td class="lecture-number">20</td>
                     <td class="date-cell">Nov 6</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 20)">Hidden Markov Models (cont.)</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-20">Hidden Markov Models (cont.)</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://arxiv.org/abs/2406.01014" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://arxiv.org/abs/2406.01014" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-20" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell"> <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-20" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell"> <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <tr class="expandable-row">
                     <td class="lecture-number"></td>
                     <td class="date-cell">Nov 11</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 21)">Project Progress Discussion</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-21">Project Progress Discussion</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
                     <td class="reading-cell"><span class="placeholder">&nbsp;</span></td>
                 </tr>
-                <tr id="details-21" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Milestones, blockers, integration, risks, next steps. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-21" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Milestones, blockers, integration, risks, next steps. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <tr class="expandable-row">
                     <td class="lecture-number">21</td>
                     <td class="date-cell">Nov 13</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 22)">On-Device AI: TinyML & Optimization</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-22">On-Device AI: TinyML & Optimization</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/3570361.3613294" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/3570361.3613294" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-22" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Quantization, pruning, distillation, microcontrollers, TFLM/TVM, latency/energy trade-offs. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-22" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Quantization, pruning, distillation, microcontrollers, TFLM/TVM, latency/energy trade-offs. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <!-- Theme 4: Applications & Intelligent Mobile Systems -->
@@ -391,34 +392,34 @@
                 <tr class="expandable-row">
                     <td class="lecture-number">22</td>
                     <td class="date-cell">Nov 18</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 23)">On-Device AI: TinyML & Optimization</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-23">On-Device AI: TinyML & Optimization</button></td>
                     <td class="assignment-cell"><strong>Homework 3 Due</strong></td>
-                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/3458864.3467681" target="_blank">Paper</a></div></td>
+                    <td class="reading-cell"><div class="reading-main"><a href="https://dl.acm.org/doi/10.1145/3458864.3467681" target="_blank" rel="noopener">Paper</a></div></td>
                 </tr>
-                <tr id="details-23" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Quantization, pruning, distillation, microcontrollers, TFLM/TVM, latency/energy trade-offs. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-23" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Quantization, pruning, distillation, microcontrollers, TFLM/TVM, latency/energy trade-offs. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <tr class="expandable-row">
                     <td class="lecture-number">23</td>
                     <td class="date-cell">Nov 20</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 24)">On-Device AI: Quantization (cont.)</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-24">On-Device AI: Quantization (cont.)</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
                     <td class="reading-cell"><span class="placeholder">&nbsp;</span></td>
                 </tr>
-                <tr id="details-24" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Quantization, pruning, distillation, microcontrollers, TFLM/TVM, latency/energy trade-offs. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-24" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Quantization, pruning, distillation, microcontrollers, TFLM/TVM, latency/energy trade-offs. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <tr class="expandable-row">
                     <td class="lecture-number">24</td>
                     <td class="date-cell">Nov 25</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 25)">On-Device AI: Pruning</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-25">On-Device AI: Pruning</button></td>
                     <td class="assignment-cell"><span class="placeholder">-</span></td>
                     <td class="reading-cell"><span class="placeholder">&nbsp;</span></td>
                 </tr>
-                <tr id="details-25" class="lecture-details-row" style="display: none;">
-                    <td colspan="5" class="lecture-details-cell">Quantization, pruning, distillation, microcontrollers, TFLM/TVM, latency/energy trade-offs. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank">Slides</a></td>
+                <tr id="details-25" class="lecture-details-row" hidden>
+                    <td colspan="5" class="lecture-details-cell">Quantization, pruning, distillation, microcontrollers, TFLM/TVM, latency/energy trade-offs. <a href="https://canvas.rice.edu/courses/83389/files" target="_blank" rel="noopener">Slides</a></td>
                 </tr>
 
                 <!-- Holiday -->
@@ -438,34 +439,35 @@
                 <tr class="expandable-row assessment-row">
                     <td class="lecture-number"></td>
                     <td class="date-cell">Dec 2</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 26)">Final Project Presentations I</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-26">Final Project Presentations I</button></td>
                     <td class="assignment-cell"><strong>Final Presentations</strong></td>
                     <td class="reading-cell"><span class="placeholder">&nbsp;</span></td>
                 </tr>
-                <tr id="details-26" class="lecture-details-row" style="display: none;">
+                <tr id="details-26" class="lecture-details-row" hidden>
                     <td colspan="5" class="lecture-details-cell">Student groups present projects (session I).</td>
                 </tr>
 
                 <tr class="expandable-row assessment-row">
                     <td class="lecture-number"></td>
                     <td class="date-cell">Dec 4</td>
-                    <td class="topic-cell" onclick="toggleDetails(event, 27)">Final Project Presentations II</td>
+                    <td class="topic-cell"><button type="button" class="topic-toggle" aria-expanded="false" aria-controls="details-27">Final Project Presentations II</button></td>
                     <td class="assignment-cell"><strong>Final Presentations</strong></td>
                     <td class="reading-cell"><span class="placeholder">&nbsp;</span></td>
                 </tr>
-                <tr id="details-27" class="lecture-details-row" style="display: none;">
+                <tr id="details-27" class="lecture-details-row" hidden>
                     <td colspan="5" class="lecture-details-cell">Student groups present projects (session II) and wrap-up.</td>
                 </tr>
 
             </tbody>
         </table>
+        </div>
     </div>
 
     <div class="policies-section">
         <h3>Course Policies and Resources.</h3>
         
         <h4>Rice Honor Code</h4>
-        <p>All students must uphold the Rice Honor Code standards established when you matriculated at Rice. If you need clarification on academic integrity expectations, procedures, or student rights, consult the <a href="http://honor.rice.edu/honor-system-handbook/" target="_blank">Honor System Handbook</a>.</p>
+        <p>All students must uphold the Rice Honor Code standards established when you matriculated at Rice. If you need clarification on academic integrity expectations, procedures, or student rights, consult the <a href="http://honor.rice.edu/honor-system-handbook/" target="_blank" rel="noopener">Honor System Handbook</a>.</p>
         
         <h4>Disability Resource Center</h4>
         <p>Any student with a documented disability needing academic accommodations should: 1) visit the Disabilities Resource Center (DRC) to ensure required documentation is on file, and 2) speak with the instructor as soon as possible. The DRC is located in Allen Center, Room 111 / adarice@rice.edu / x5841.</p>

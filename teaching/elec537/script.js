@@ -3,42 +3,13 @@
  * Handles expandable lecture details in the course schedule table
  */
 
-/**
- * Toggles the visibility of lecture details for a specific lecture
- * @param {Event} event - The click event object
- * @param {number} lectureId - The ID of the lecture to toggle details for
- */
-function toggleDetails(event, lectureId) {
-    // Prevent event bubbling to avoid unwanted behavior
-    event.stopPropagation();
-    
-    // Find the details row for this lecture
-    const detailsRow = document.getElementById('details-' + lectureId);
-    
-    // Error handling: log and exit if details row doesn't exist
-    if (!detailsRow) {
-        console.error('Detail row not found for lecture ' + lectureId);
-        return;
-    }
-    
-    // Toggle visibility: show if hidden, hide if visible
-    if (detailsRow.style.display === 'none' || detailsRow.style.display === '') {
-        detailsRow.style.display = 'table-row';
-    } else {
-        detailsRow.style.display = 'none';
-    }
-}
-
-/**
- * Optional: Close all open lecture details
- * This function can be called to collapse all expanded lectures
- */
-function closeAllDetails() {
-    const allDetailRows = document.querySelectorAll('.lecture-details-row');
-    allDetailRows.forEach(row => {
-        row.style.display = 'none';
+document.querySelectorAll('.topic-toggle').forEach(button => {
+    const row = document.getElementById(button.getAttribute('aria-controls'));
+    button.addEventListener('click', () => {
+        row.hidden = !row.hidden;
+        button.setAttribute('aria-expanded', String(!row.hidden));
     });
-}
+});
 
 /**
  * Apply alternating row colors to lecture rows
