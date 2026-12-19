@@ -1,71 +1,84 @@
-// Google Analytics Enhanced Event Tracking
+// Use the existing GA4 stream only on the public site. Skip local previews.
+(() => {
+    if (!['nakulg.com', 'www.nakulg.com'].includes(location.hostname)) return;
 
-document.addEventListener('DOMContentLoaded', function () {
-
-    // Track social media icon clicks
-    const socialIcons = document.querySelectorAll('.social-icons a');
-    socialIcons.forEach(icon => {
-        icon.addEventListener('click', function () {
-            const platform = this.getAttribute('aria-label');
-            gtag('event', 'click', {
-                'event_category': 'Social Media',
-                'event_label': platform,
-                'transport_type': 'beacon'
-            });
-        });
+    const measurementId = 'G-37ETKD1P5L';
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', measurementId, {
+        allow_google_signals: false,
+        allow_ad_personalization_signals: false
     });
 
-    // Track navigation link clicks
-    const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
-    navLinks.forEach(link => {
-        link.addEventListener('click', function () {
-            const section = this.getAttribute('href').substring(1);
-            gtag('event', 'click', {
-                'event_category': 'Navigation',
-                'event_label': section,
-                'transport_type': 'beacon'
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+    document.head.appendChild(tag);
+
+    // Only the homepage has custom events. Leave standard downloads and
+    // outbound clicks to GA4 enhanced measurement.
+    if (!document.querySelector('#research')) return;
+
+    function trackLink(event) {
+        if (event.type === 'auxclick' && event.button !== 1) return;
+        const link = event.target.closest('a[href]');
+        if (!link || event.defaultPrevented) return;
+
+        const item = link.closest('.publication-item');
+        const label = link.getAttribute('aria-label') || link.textContent.trim();
+        if (item) {
+            const name = item.querySelector('.pub-title').textContent.split(':')[0];
+            const venue = item.querySelector('.pub-venue strong').textContent;
+            gtag('event', 'publication_click', {
+                content_name: `${name} (${venue})`.slice(0, 100),
+                resource_type: label
             });
-        });
+        } else if (link.closest('.navbar')) {
+            gtag('event', 'navigation_click', { section_name: link.hash.slice(1) });
+        } else if (link.closest('.social-icons, #publications')) {
+            gtag('event', 'profile_click', {
+                content_name: link.closest('#publications') ? 'Google Scholar' : label,
+                section_name: link.closest('#publications') ? 'publications' : 'profile'
+            });
+        } else if (link.closest('#awards')) {
+            gtag('event', 'award_click', { content_name: label });
+        } else if (link.closest('#news')) {
+            gtag('event', 'news_click', { content_name: label });
+        }
+    }
+    document.addEventListener('click', trackLink);
+    document.addEventListener('auxclick', trackLink);
+    document.querySelector('.news-toggle').addEventListener('click', event => {
+        if (event.currentTarget.getAttribute('aria-expanded') === 'true') {
+            gtag('event', 'news_expand');
+        }
     });
 
-    // Track publication link clicks (delegated for dynamic content)
-    const pubList = document.getElementById('pub-list');
-    if (pubList) {
-        pubList.addEventListener('click', function (e) {
-            if (e.target.tagName === 'A' && e.target.href.includes('.pdf')) {
-                gtag('event', 'click', {
-                    'event_category': 'Publication',
-                    'event_label': e.target.href,
-                    'transport_type': 'beacon'
-                });
-            }
-        });
+    // Count each section once after one continuous second in a visible tab.
+    if (!('IntersectionObserver' in window)) return;
+    const timers = new Map();
+    const observer = new IntersectionObserver(entries => {
+        for (const { target, isIntersecting } of entries) {
+            clearTimeout(timers.get(target));
+            timers.delete(target);
+            if (!isIntersecting || document.hidden) continue;
+            timers.set(target, setTimeout(() => {
+                timers.delete(target);
+                if (document.hidden) return;
+                gtag('event', 'section_view', { section_name: target.id });
+                observer.unobserve(target);
+                remaining.delete(target);
+            }, 1000));
+        }
+    }, { rootMargin: '-90px 0px -60px' });
+    const remaining = new Set(document.querySelectorAll('main section[id]'));
+    function watchSections() {
+        observer.disconnect();
+        timers.forEach(timer => clearTimeout(timer));
+        timers.clear();
+        if (!document.hidden) remaining.forEach(section => observer.observe(section));
     }
-
-    // Track award link clicks (delegated for dynamic content)
-    const awardsList = document.getElementById('awards-list');
-    if (awardsList) {
-        awardsList.addEventListener('click', function (e) {
-            if (e.target.tagName === 'A') {
-                gtag('event', 'click', {
-                    'event_category': 'Award',
-                    'event_label': e.target.textContent,
-                    'transport_type': 'beacon'
-                });
-            }
-        });
-    }
-
-    // Track CV download
-    // This requires the CV link to have an id="cv-link"
-    const cvLink = document.querySelector('a[href*="nakulgarg_cv.pdf"]');
-    if (cvLink) {
-        cvLink.addEventListener('click', function() {
-            gtag('event', 'click', {
-                'event_category': 'Download',
-                'event_label': 'CV',
-                'transport_type': 'beacon'
-            });
-        });
-    }
-});
+    document.addEventListener('visibilitychange', watchSections);
+    watchSections();
+})();
